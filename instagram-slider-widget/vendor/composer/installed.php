@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/instagram-slider-widget',
-        'pretty_version' => 'v2.3.9',
-        'version' => '2.3.9.0',
-        'reference' => 'e9543fbafd053eea3e4fdbb2369e2f40608ac32f',
+        'pretty_version' => 'v2.3.10',
+        'version' => '2.3.10.0',
+        'reference' => '7adc99dbcb88c7a21d8343f36fa04ea294a50a49',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,18 +11,18 @@
     ),
     'versions' => array(
         'codeinwp/instagram-slider-widget' => array(
-            'pretty_version' => 'v2.3.9',
-            'version' => '2.3.9.0',
-            'reference' => 'e9543fbafd053eea3e4fdbb2369e2f40608ac32f',
+            'pretty_version' => 'v2.3.10',
+            'version' => '2.3.10.0',
+            'reference' => '7adc99dbcb88c7a21d8343f36fa04ea294a50a49',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
             'dev_requirement' => false,
         ),
         'codeinwp/themeisle-sdk' => array(
-            'pretty_version' => '3.3.71',
-            'version' => '3.3.71.0',
-            'reference' => 'cd7acfc0b01b8d5712736aa3721d689591ced991',
+            'pretty_version' => '3.3.72',
+            'version' => '3.3.72.0',
+            'reference' => '66036fa0ef8168f7e5a3f7bf06dc88733e1d46db',
             'type' => 'library',
             'install_path' => __DIR__ . '/../codeinwp/themeisle-sdk',
             'aliases' => array(),

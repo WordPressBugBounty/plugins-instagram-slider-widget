@@ -589,14 +589,22 @@ class WIS_Instagram_Pro {
 	public function display_header_with_stories( $account, $account_data, $stories, $enable_stories ) {
 		$plugin_version = WIS_Plugin::app()->getPluginVersion();
 		$prefix         = WIS_Plugin::app()->getPrefix();
+		$public_account = [
+			'username'            => isset( $account_data['username'] ) ? sanitize_text_field( $account_data['username'] ) : '',
+			'profile_picture_url' => isset( $account_data['profile_picture_url'] ) ? esc_url_raw( $account_data['profile_picture_url'] ) : '',
+		];
+
+		if ( ! $public_account['profile_picture_url'] && isset( $account_data['profile_picture'] ) ) {
+			$public_account['profile_picture_url'] = esc_url_raw( $account_data['profile_picture'] );
+		}
 
 		wp_enqueue_style( $prefix . '_stories-css', WIG_COMPONENT_URL . '/assets/css/socialstory.css' );
 		wp_enqueue_script( $prefix . '_stories-js', WIG_COMPONENT_URL . '/assets/js/socialstory.js', array(), $plugin_version, true );
 		wp_enqueue_script( $prefix . '_stories-view-js', WIG_COMPONENT_URL . '/assets/js/socialstory-view.js', array( $prefix . '_stories-js', 'jqeury' ), $plugin_version, true );
 
 
-		$stories_data = json_encode( [
-			'account' => $account,
+		$stories_data = wp_json_encode( [
+			'account' => $public_account,
 			'stories' => $stories,
 		] );
 		wp_add_inline_script( WIS_Plugin::app()->getPrefix() . '_stories-view-js', "var stories_data = $stories_data;" );
