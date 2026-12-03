@@ -83,6 +83,7 @@ class WIS_Plugin extends \Wbcr_Factory481_Plugin {
         add_filter( 'themeisle_sdk_products', [ __CLASS__, 'register_sdk' ] );
 		add_filter( 'themeisle_sdk_blackfriday_data', [ $this, 'add_black_friday_data' ] );
 		add_filter( 'instagram_slider_widget_ai_connect_metadata', [ $this, 'add_ai_connect_metadata' ] );
+		add_filter( 'instagram_slider_widget_support_hub_metadata', [ $this, 'add_support_hub_metadata' ] );
     }
 
     /**
@@ -319,6 +320,24 @@ class WIS_Plugin extends \Wbcr_Factory481_Plugin {
 				__( 'Refresh my YouTube feed so it shows the latest videos.', 'instagram-slider-widget' ),
 			],
 			'ability_prefix'    => 'social-feed',
+		];
+	}
+
+	/**
+	 * Opt in to the SDK Support Hub: the links shown in the Help form.
+	 *
+	 * @return array{is_pro: bool, links: array<int, array{icon: string, text: string, url: string}>}
+	 */
+	public function add_support_hub_metadata() {
+		return [
+			'is_pro' => false,
+			'links'  => [
+				[
+					'icon' => 'groups',
+					'text' => __( 'Community Forum', 'instagram-slider-widget' ),
+					'url'  => 'https://wordpress.org/support/plugin/instagram-slider-widget/',
+				],
+			],
 		];
 	}
 

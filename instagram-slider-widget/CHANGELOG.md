@@ -1,3 +1,8 @@
+#####   Version 2.3.11 (2026-12-02)
+
+- Added a Help panel to make it easier to contact support and find answers
+- Updated dependencies
+
 #####   Version 2.3.10 (2026-11-16)
 
 - Enhanced security

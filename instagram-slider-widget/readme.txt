@@ -3,7 +3,7 @@ Contributors: themeisle
 Tags: instagram feed, facebook feed, youtube gallery, social widget, slider
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 2.3.10
+Stable tag: 2.3.11
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,14 @@ Yes. You can create and display multiple Instagram, Facebook, and YouTube feeds 
 11. Highlight layout
 
 == Changelog ==
+
+#####   Version 2.3.11 (2026-12-02)
+
+- Added a Help panel to make it easier to contact support and find answers
+- Updated dependencies
+
+
+
 
 #####   Version 2.3.10 (2026-11-16)
 
